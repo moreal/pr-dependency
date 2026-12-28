@@ -10,11 +10,11 @@ __all__ = (
 
 
 class ConfigServiceBackend(abc.ABC):
-    @abc.abstractclassmethod
+    @abc.abstractmethod
     def get(self, key: str) -> str:
         ...
 
-    @abc.abstractclassmethod
+    @abc.abstractmethod
     def set(self, key: str, value: str) -> None:
         ...
 
